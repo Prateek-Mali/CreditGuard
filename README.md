@@ -178,7 +178,7 @@ CreditGuard is a **Machine Learning college project** built by a second year AI/
 
 ## 👨‍💻 Built By
 
-**Pratik Mali** — Second Year B.Tech AI/ML Engineering Student
+**Pratik Mali** — Second Year BCA AI/ML Engineering Student
 
 [![GitHub](https://img.shields.io/badge/GitHub-Prateek--Mali-black?logo=github)](https://github.com/Prateek-Mali)
 
